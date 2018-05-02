@@ -18,7 +18,7 @@ Babybook, a Facebook clone, is a social media application that allows parents to
 * Only friends can view user's private profile.
 ### 6. Comments/posting on each others’ walls
 * User can post their baby's photo on personal wall.
-* Other user can comment, like or sharing the photo.
+* Other user can comment, like or share the photo.
 ### 7. News Feed
 * User can like the interested news source.
 * User can see the most recently baby news.
