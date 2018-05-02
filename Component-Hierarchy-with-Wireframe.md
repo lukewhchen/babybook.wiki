@@ -1,4 +1,3 @@
-# Component Hierarchy with Wireframe
 ## Functional Component Hierarchy
 * Root
   * App
