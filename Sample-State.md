@@ -1,6 +1,6 @@
+```
 { 
 entities: {
-
     posts: {
 
       1: {
@@ -62,3 +62,4 @@ entities: {
 
   session: { id: 1 }
 }
+```
