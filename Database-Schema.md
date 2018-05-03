@@ -17,7 +17,7 @@
 | id              | integer        | not null, primary key    |
 | body            | string         | not null      |
 | location        | string         | not null      |
-| post_image_url  | string         | not null      |
+| post_image_url  | string         |       |
 | author_id       | integer        | not null, foreign key    |
 | timestamps      | datetime       |               |
 
