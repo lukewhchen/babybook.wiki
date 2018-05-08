@@ -5,10 +5,10 @@
 | id              | integer        | not null, primary key    |
 | username        | string         | not null      |
 | email           | string         | not null      |
-| work            | string         |  optional     |
-| school          | string         |  optional     |
-| hometown        | string         |  optional     |
-| image_url       | string         |  optional     |
+| work            | string         | optional      |
+| school          | string         | optional      |
+| hometown        | string         | optional      |
+| image_url       | string         | optional      |
 | password_digest | string         | not null      |
 | session_token   | string         | not null      |
 | timestamps      | datetime       |               |
