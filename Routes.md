@@ -3,8 +3,6 @@
 /log-in
 /sign-up
 /users/:userId - user profile
-/posts - show all posts
-/posts/new - create a post
 /posts/:postId - post show
 /posts/:postId/edit - update a post
 ```
