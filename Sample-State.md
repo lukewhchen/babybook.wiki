@@ -1,6 +1,32 @@
 ```
 { 
 entities: {
+
+    users: {
+
+      1: {
+        id: 1,
+        username: "luke",
+        img_url: ""
+      },
+      2: {
+        id: 2,
+        username: "mia",
+        img_url: ""
+      },
+      3: {
+        id: 3,
+        username: "babysister",
+        img_url: ""
+      },
+      4: {
+        id: 4,
+        username: "babyhater",
+        img_url: "https://twitter.com/dailyedge/status/956637829161017347"
+      }
+
+    },
+
     posts: {
 
       1: {
@@ -24,32 +50,27 @@ entities: {
         likes: 2,
         current_user_likes: false
       }
+
     },
 
-    users: {
+    comments: {
 
       1: {
         id: 1,
-        username: "luke",
-        img_url: ""
-      }
+        body: "how adorable baby~~~",
+        author_id: 1
+      },
       2: {
         id: 2,
-        username: "mia",
-        img_url: ""
-      },
-      3: {
-        id: 3,
-        username: "babysister",
-        img_url: ""
-      },
-      4: {
-        id: 4,
-        username: "babyhater",
-        img_url: "https://twitter.com/dailyedge/status/956637829161017347"
+        body: "hi there",
+        author_id: 4
       }
-    }
-  },
+  
+    },
+
+    friendships: { friend_id: [2, 3] }
+
+    },
 
   ui: {
     loading: true/false
@@ -57,7 +78,7 @@ entities: {
 
   errors: {
     login: ["Incorrect username/password combination"],
-    postForm: ["Post cannot be blank"],
+    postForm: ["Post cannot be blank"]
   },
 
   session: { id: 1 }
