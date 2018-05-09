@@ -3,14 +3,16 @@
 | column          | data type      | detail        |
 | :---            |     :---:      |          :--- |
 | id              | integer        | not null, primary key    |
-| username        | string         | not null      |
+| first_name      | string         | not null      |
+| last_name       | string         | not null      |
 | email           | string         | not null      |
-| work            | string         | optional      |
-| school          | string         | optional      |
-| hometown        | string         | optional      |
-| image_url       | string         | optional      |
 | password_digest | string         | not null      |
 | session_token   | string         | not null      |
+| hometown        | string         | optional      |
+| workplace       | string         | optional      |
+| school          | string         | optional      |
+| gender          | string         | optional      |
+| image_url       | string         | optional      |
 | timestamps      | datetime       |               |
 
 ## Posts
