@@ -20,9 +20,9 @@
 | column          | data type      | detail        |
 | :---            |     :---:      |          :--- |
 | id              | integer        | not null, primary key    |
-| body            | string         | not null      |
-| post_image_url  | string         |       |
+| body            | text           | not null      |
 | author_id       | integer        | not null, foreign key    |
+| post_image_url  | string         |               |
 | timestamps      | datetime       |               |
 
 ## Comments
