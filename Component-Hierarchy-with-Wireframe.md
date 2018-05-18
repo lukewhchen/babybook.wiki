@@ -18,5 +18,6 @@
 * News Feed
 * Weather 
 * Baby information
-![](babybook/docs/01_Sign-in page.jpeg)
+
+![](docs/01_Sign-in page.jpeg)
 
