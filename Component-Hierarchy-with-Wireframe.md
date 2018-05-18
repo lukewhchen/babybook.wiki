@@ -19,5 +19,7 @@
 * Weather 
 * Baby information
 
-![](docs/01_Sign-in page.jpeg)
+![](https://github.com/lukewhchen/babybook/blob/master/docs/01_Sign-in%20page.jpeg?raw=true)
+![](https://github.com/lukewhchen/babybook/blob/master/docs/02_Main%20page.jpeg?raw=true)
+![](https://github.com/lukewhchen/babybook/blob/master/docs/03_User%20page.jpeg?raw=true)
 
