@@ -18,8 +18,5 @@
 * News Feed
 * Weather 
 * Baby information
-
 ![](babybook/docs/01_Sign-in page.jpeg)
-![](https://github.com/lukewhchen/babybook/blob/master/02_Main%20page.jpeg)
-![](https://github.com/lukewhchen/babybook/blob/master/03_User%20page.jpeg)
 
